@@ -145,6 +145,14 @@ Trusted as code rather than checked: Lean 4 v4.34.0-rc1, Mathlib `de5ce8a9` and 
 the island's transcription of the Polymath15 formula for H_t. The read-back is the human check that
 the registered statement says what this README says it says.
 
+## Version 1.2: a status note (November 2026)
+
+No result, Lean file or proof changes. The paper gains a dated status note:
+
+> In November 2026 a Lean 4 development, lsernau/grh-lean (described by its repository as a rewrite of the Alpöge–Claude development), was released that states the Riemann Hypothesis and four forms of the Generalized Riemann Hypothesis for Dirichlet L-functions, in its own definitions, as theorems. In our replay of it at commit 72fead10, an automated replay on one machine, the tool Comparator accepted its five statements with the standard three axioms under a reduced set of five kernels (lean4lean not run), with the tool's own sandbox disabled (riemann-hypothesis-lean, survey entry CALIBRATION, v1.2.1, doi:10.5281/zenodo.24697600). By the repository's own statement no mathematician has read the proof through. We have not audited its mathematics, and nothing in the paper depends on it. Where the paper calls the Riemann Hypothesis open, that is its status in the published literature.
+
+If that artefact's proof is correct, then Λ = 0: the Riemann Hypothesis is Λ ≤ 0, and Λ ≥ 0 is Rodgers and Tao's theorem. That implication is classical and is not composed in Lean here.
+
 ## What this does and does not advance
 
 Newman's conjecture was a theorem before this work. The known range of Λ was [0, 1/2] before and
@@ -164,8 +172,8 @@ kernel has yet.
 
 ## The paper
 
-`paper/paper.pdf`, CC-BY-4.0 (15 pages in v1.1.0); archived with this repository at Zenodo, DOI
-[10.5281/zenodo.23292885](https://doi.org/10.5281/zenodo.23292885) for v1.1.0, [10.5281/zenodo.23287833](https://doi.org/10.5281/zenodo.23287833) for v1.0.0, and
+`paper/paper.pdf`, CC-BY-4.0 (16 pages in v1.2.0); archived with this repository at Zenodo, DOI
+[10.5281/zenodo.24697846](https://doi.org/10.5281/zenodo.24697846) for v1.2.0, [10.5281/zenodo.23292885](https://doi.org/10.5281/zenodo.23292885) for v1.1.0, [10.5281/zenodo.23287833](https://doi.org/10.5281/zenodo.23287833) for v1.0.0, and
 [10.5281/zenodo.23287832](https://doi.org/10.5281/zenodo.23287832) for all versions. It states the theorem
 as formalized, walks Dobner's six steps and the three departures, gives the module map with the
 headline statements in Lean, lays out the verification chain, and says plainly what is and is not
